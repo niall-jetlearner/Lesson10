@@ -1,31 +1,30 @@
-my_set = {1,2,3,4,}
+#number = int(input("Enter a number from 1-20"))
+#if number == (1,3,5,7,9,11,13,15,17,19):
+#    print ("Your number is even")
+#else:
+#     print ("Your number is odd")
+import random
 
-my_set2 = set([3,4,5,6])
 
-print (my_set)
-print (my_set2)
+marks = []
+for i in range(20)
+    marks.append(randomrandint(0, 100)
 
-s = {1,2,2,3}
-print(s)
 
-s.add(4)
-print(s)
+low = []     
+mid = []    
+high =[]   
 
-s.remove(2)
+for i in marks:
+    if i <= 30:
+        low.append(i)
+    elif i >= 70:
+        high.append(i)
+        else:
+        mid.append(i)
 
-s.discard(10)
 
-s.clear()
-print(s)
-
-a = {1,2,3}
-b = {3,4,5}
-
-print (a | b)
-
-print (a & b)
-
-print (a - b)
-print (b - a)
-
-print (a ^ b)
+print("All my marks:", marks)
+print("Marks 30 or less:", low)
+print("Marks between 31 and 69:", mid)
+prit("Marks 70 or more:", high) 
